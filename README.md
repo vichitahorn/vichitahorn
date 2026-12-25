@@ -1,16 +1,20 @@
-## Hi there 👋
+# My Digital Literacy & AI Portfolio
 
-<!--
-**vichitahorn/vichitahorn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+Hi, I am Vichita Horn, a student studying Digital Business at CADT. I am learning how to use AI tools and digital resources safely and effectively for my studies and future business projects.
 
-Here are some ideas to get you started:
+## What I learned
+- How to verify AI output and delete false claims
+- How to write clear prompts for study and research
+- How to save and cite sources using Zotero
+- How to judge sources with CRAAP
+- How to check fairness of AI decisions
+- How to create and update a public repository on GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I used
+- Zotero: saved and cited sources
+- Gemini: helped draft initial structure
+- GitHub: hosted my portfolio repository
+
+## Contact
+- Connect with me on [LinkedIn](paste-your-linkedin-link-here)
