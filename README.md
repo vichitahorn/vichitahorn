@@ -17,4 +17,4 @@ Hi, I am Vichita Horn, a student studying Digital Business specialized in E-Comm
 - GitHub: hosted my portfolio repository
 
 ## Contact
-- Connect with me on [LinkedIn](paste-your-linkedin-link-here)
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/vichita-horn-91748342b?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
