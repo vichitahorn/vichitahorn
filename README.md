@@ -1,7 +1,7 @@
 # My Digital Literacy & AI Portfolio
 
 ## About me
-Hi, I am Vichita Horn, a student studying Digital Business at CADT. I am learning how to use AI tools and digital resources safely and effectively for my studies and future business projects.
+Hi, I am Vichita Horn, a student studying Digital Business specialized in E-Commerce at CADT. I am learning how to use AI tools and digital resources safely and effectively for my studies and future business projects.
 
 ## What I learned
 - How to verify AI output and delete false claims
